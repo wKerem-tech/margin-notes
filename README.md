@@ -4,6 +4,8 @@
 
 A notebook inside the game, with a separate set of notes for every world and server.
 
+![Screenshot](docs/screenshot.png)
+
 ## What it does
 
 - Write as many notes as you like. The first line is the title.
