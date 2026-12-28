@@ -22,7 +22,7 @@ public final class EditScreen extends Screen {
         int w = Math.min(360, width - 30);
         int x = (width - w) / 2;
         box = MultiLineEditBox.builder().setX(x).setY(26).setPlaceholder(Component.translatable("margin-notes.write"))
-                .build(font, w, height - 62, title);
+                .build(font, w, height - 74, title);
         box.setCharacterLimit(8000);
         box.setValue(note.text);
         box.setValueListener(text -> {
