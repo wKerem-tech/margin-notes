@@ -18,11 +18,11 @@ public final class PlayTest implements FabricClientGameTest {
             mc.options.simulationDistance().set(5);
         });
         try (TestSingleplayerContext world = context.worldBuilder().create()) {
-            world.getClientWorld().waitForChunksRender();
             context.runOnClient(mc -> {
                 mc.options.menuBackgroundBlurriness().set(5);
                 mc.options.framerateLimit().set(60);
             });
+            world.getClientWorld().waitForChunksRender();
             context.getInput().pressKey(MarginNotes.open);
             context.waitForScreen(NotesScreen.class);
             context.waitTicks(3);
