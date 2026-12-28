@@ -10,6 +10,11 @@ import net.fabricmc.fabric.api.client.gametest.v1.context.TestSingleplayerContex
 public final class PlayTest implements FabricClientGameTest {
     @Override
     public void runTest(ClientGameTestContext context) {
+        // The test machine has no graphics card, so keep the world small.
+        context.runOnClient(mc -> {
+            mc.options.renderDistance().set(5);
+            mc.options.simulationDistance().set(5);
+        });
         try (TestSingleplayerContext world = context.worldBuilder().create()) {
             world.getClientWorld().waitForChunksRender();
             context.getInput().pressKey(MarginNotes.open);
