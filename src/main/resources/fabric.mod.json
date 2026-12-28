@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "margin-notes",
+  "version": "${version}",
+  "name": "Margin Notes",
+  "description": "A notebook inside the game, with a separate set of notes for every world and server.",
+  "authors": [
+    "wKerem-tech"
+  ],
+  "contact": {
+    "homepage": "https://github.com/wKerem-tech/margin-notes",
+    "sources": "https://github.com/wKerem-tech/margin-notes",
+    "issues": "https://github.com/wKerem-tech/margin-notes/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/margin-notes/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.wkeremtech.marginnotes.MarginNotes"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

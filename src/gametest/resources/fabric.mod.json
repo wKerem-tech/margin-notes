@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "margin-notes-test",
+  "version": "1.0.0",
+  "name": "Margin Notes play test",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "io.github.wkeremtech.marginnotes.test.PlayTest"
+    ]
+  },
+  "depends": {
+    "margin-notes": "*"
+  }
+}

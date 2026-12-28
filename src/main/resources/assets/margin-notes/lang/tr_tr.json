@@ -1,0 +1,15 @@
+{
+  "key.category.margin-notes.main": "Kenar Notları",
+  "key.margin-notes.open": "Notları aç",
+  "margin-notes.title": "Notlar",
+  "margin-notes.search": "Notlarda ara...",
+  "margin-notes.empty": "Burada henüz not yok. İlkini yaz!",
+  "margin-notes.new": "Yeni not",
+  "margin-notes.edit": "Notu düzenle",
+  "margin-notes.write": "Buraya yaz. İlk satır başlık olur.",
+  "margin-notes.untitled": "Başlıksız",
+  "margin-notes.pin": "Ekrana sabitle",
+  "margin-notes.unpin": "Sabitlemeyi kaldır",
+  "margin-notes.pinned": "sabit",
+  "margin-notes.here": "Koordinat ekle"
+}
